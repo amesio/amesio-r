@@ -1,0 +1,66 @@
+Package: amesio
+Title: R SDK for the Amesio API
+Version: 1.0.8
+Authors@R:
+    person("Amesio", email = "support+open-source@amesio.com", role = c("aut", "cre", "cph"))
+Description: R SDK for the Amesio public API. Provides R6 classes,
+    one per API operation, sent through a client that authenticates, retries
+    and signals typed conditions.
+License: Apache License (>= 2)
+URL: https://github.com/amesio/amesio-r, https://amesio.com/business/docs/sdks/r
+BugReports: https://github.com/amesio/amesio-r/issues
+Encoding: UTF-8
+Depends:
+    R (>= 4.1.0)
+Imports:
+    R6 (>= 2.5.0),
+    httr2 (>= 1.0.0),
+    jsonlite (>= 1.8.8),
+    utils,
+    uuid (>= 1.0-0)
+Collate:
+    'command.R'
+    'client.R'
+    'errors.R'
+    'client-v1-apps-cancel-added-event.R'
+    'client-v1-apps-update-added-event.R'
+    'client-v1-events-create-event.R'
+    'client-v1-events-create-event-invite.R'
+    'client-v1-finance-read-invoice-summary.R'
+    'client-v1-finance-read-invoice-summaries.R'
+    'client-v1-finance-read-workspace-payments.R'
+    'client-v1-staff-read-time-off.R'
+    'client-v1-staff-remove-time-off.R'
+    'client-v1-staff-upsert-time-off.R'
+    'client-v1-users-whoami.R'
+    'client-v1-webhooks-create-one.R'
+    'client-v1-webhooks-delete-one.R'
+    'client-v1-webhooks-read-one.R'
+    'client-v1-webhooks-read-deliveries.R'
+    'client-v1-webhooks-read-many.R'
+    'client-v1-webhooks-replay-delivery.R'
+    'client-v1-webhooks-rotate-secret.R'
+    'client-v1-webhooks-test-one.R'
+    'client-v1-webhooks-update-one.R'
+    'client-v1-workspaces-approve-booking.R'
+    'client-v1-workspaces-archive-client.R'
+    'client-v1-workspaces-cancel-booking.R'
+    'client-v1-workspaces-check-in-booking.R'
+    'client-v1-workspaces-create-booking.R'
+    'client-v1-workspaces-create-client.R'
+    'client-v1-workspaces-read-one.R'
+    'client-v1-workspaces-list-service-types.R'
+    'client-v1-workspaces-read-workspace-bookings.R'
+    'client-v1-workspaces-read-client-bookings.R'
+    'client-v1-workspaces-list-clients.R'
+    'client-v1-workspaces-list-slots.R'
+    'client-v1-workspaces-read-workspace-staff.R'
+    'client-v1-workspaces-mark-no-show.R'
+    'client-v1-workspaces-read-booking-timeline.R'
+    'client-v1-workspaces-read-service-type.R'
+    'client-v1-workspaces-read-workspace-booking.R'
+    'client-v1-workspaces-read-client.R'
+    'client-v1-workspaces-reject-booking.R'
+    'client-v1-workspaces-reschedule-booking.R'
+    'client-v1-workspaces-update-client.R'
+    'client-v1-workspaces-upsert-client.R'
